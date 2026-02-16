@@ -1,3 +1,3 @@
-## Heyyyo everyone, welcome to my git guid
-- yo Johnny here
+## Hello, world
+
 - I am adding this from 'feature-branch':
